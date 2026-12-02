@@ -1,0 +1,12 @@
+[project]
+name = "isu-autotests-api"
+version = "0.1.0"
+description = "Автотесты API AI-агентов ИСУ: эталонные данные, вызов API, LLM as a judge"
+requires-python = ">=3.10"
+dependencies = ["pytest>=8", "pyyaml>=6"]
+
+[tool.pytest.ini_options]
+testpaths = ["agents"]
+pythonpath = ["."]
+python_files = ["test_*.py"]
+addopts = "-ra"
